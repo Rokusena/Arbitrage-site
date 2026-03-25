@@ -8,8 +8,9 @@ venv/
 env/
 .venv/
 
-# Environment variables
+# Environment variables & secrets
 .env
+*.pem
 
 # IDE
 .vscode/
@@ -20,9 +21,13 @@ env/
 # Logs
 *.log
 
-# Data files (contain user-specific info)
-data/state.json
-data/blacklist.json
+# Debug artifacts
+*_debug.html
+
+# Data files (scraped odds, runtime state)
+data/*.json
+*.odds.json
+csgo500*.json
 
 # OS files
 .DS_Store
