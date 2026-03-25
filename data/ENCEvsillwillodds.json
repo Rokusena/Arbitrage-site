@@ -1,0 +1,108 @@
+{
+  "game": "ENCE vs illwill",
+  "team1": "ENCE",
+  "team2": "illwill",
+  "hltv_url": "https://www.hltv.org/matches/2390153/ence-vs-illwill-copenhagen-gaming-week-showdown-2026",
+  "odds": [
+    {
+      "provider": "GGBet",
+      "ENCE_odds": 1.58,
+      "illwill_odds": 2.23
+    },
+    {
+      "provider": "Thunderpick",
+      "ENCE_odds": 1.55,
+      "illwill_odds": 2.3
+    },
+    {
+      "provider": "1xbet",
+      "ENCE_odds": 1.57,
+      "illwill_odds": 2.29
+    },
+    {
+      "provider": "Betify",
+      "ENCE_odds": 1.62,
+      "illwill_odds": 2.12
+    },
+    {
+      "provider": "bcgame",
+      "ENCE_odds": 1.74,
+      "illwill_odds": 2.04
+    },
+    {
+      "provider": "22bet",
+      "ENCE_odds": 1.54,
+      "illwill_odds": 2.25
+    },
+    {
+      "provider": "vulkan",
+      "ENCE_odds": 1.58,
+      "illwill_odds": 2.22
+    },
+    {
+      "provider": "roobet",
+      "ENCE_odds": 1.71,
+      "illwill_odds": 2.02
+    },
+    {
+      "provider": "GranaWin",
+      "ENCE_odds": 1.54,
+      "illwill_odds": 2.25
+    },
+    {
+      "provider": "N1Bet",
+      "ENCE_odds": 1.55,
+      "illwill_odds": 2.3
+    },
+    {
+      "provider": "Housebets",
+      "ENCE_odds": 1.62,
+      "illwill_odds": 2.12
+    },
+    {
+      "provider": "betory",
+      "ENCE_odds": 1.62,
+      "illwill_odds": 2.12
+    },
+    {
+      "provider": "Rainbet",
+      "ENCE_odds": 1.62,
+      "illwill_odds": 2.12
+    },
+    {
+      "provider": "Epicbet",
+      "ENCE_odds": 1.66,
+      "illwill_odds": 2.2
+    },
+    {
+      "provider": "Vavada",
+      "ENCE_odds": 1.62,
+      "illwill_odds": 2.1
+    },
+    {
+      "provider": "HolyLuck",
+      "ENCE_odds": 1.62,
+      "illwill_odds": 2.12
+    },
+    {
+      "provider": "Duel.com",
+      "ENCE_odds": 1.67,
+      "illwill_odds": 2.2
+    },
+    {
+      "provider": "duelbits",
+      "ENCE_odds": 1.55,
+      "illwill_odds": 2.3
+    },
+    {
+      "provider": "Tikataka",
+      "ENCE_odds": 1.53,
+      "illwill_odds": 2.25
+    },
+    {
+      "provider": "Cybet",
+      "ENCE_odds": 1.62,
+      "illwill_odds": 2.12
+    }
+  ]
+}

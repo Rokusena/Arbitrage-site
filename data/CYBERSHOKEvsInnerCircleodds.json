@@ -1,0 +1,143 @@
+{
+  "game": "CYBERSHOKE vs Inner Circle",
+  "team1": "CYBERSHOKE",
+  "team2": "Inner Circle",
+  "hltv_url": "https://www.hltv.org/matches/2390120/cybershoke-vs-inner-circle-iem-atlanta-2026-closed-qualifier",
+  "odds": [
+    {
+      "provider": "GGBet",
+      "CYBERSHOKE_odds": 3.21,
+      "Inner Circle_odds": 1.32
+    },
+    {
+      "provider": "Thunderpick",
+      "CYBERSHOKE_odds": 3.3,
+      "Inner Circle_odds": 1.28
+    },
+    {
+      "provider": "1xbet",
+      "CYBERSHOKE_odds": 3.49,
+      "Inner Circle_odds": 1.27
+    },
+    {
+      "provider": "Betify",
+      "CYBERSHOKE_odds": 1.86,
+      "Inner Circle_odds": 1.86
+    },
+    {
+      "provider": "scored",
+      "CYBERSHOKE_odds": 3.21,
+      "Inner Circle_odds": 1.32
+    },
+    {
+      "provider": "bcgame",
+      "CYBERSHOKE_odds": 1.88,
+      "Inner Circle_odds": 1.88
+    },
+    {
+      "provider": "22bet",
+      "CYBERSHOKE_odds": 3.43,
+      "Inner Circle_odds": 1.25
+    },
+    {
+      "provider": "vulkan",
+      "CYBERSHOKE_odds": 3.21,
+      "Inner Circle_odds": 1.31
+    },
+    {
+      "provider": "roobet",
+      "CYBERSHOKE_odds": 1.85,
+      "Inner Circle_odds": 1.85
+    },
+    {
+      "provider": "GranaWin",
+      "CYBERSHOKE_odds": 3.43,
+      "Inner Circle_odds": 1.25
+    },
+    {
+      "provider": "N1Bet",
+      "CYBERSHOKE_odds": 3.3,
+      "Inner Circle_odds": 1.28
+    },
+    {
+      "provider": "jokery",
+      "CYBERSHOKE_odds": 3.21,
+      "Inner Circle_odds": 1.32
+    },
+    {
+      "provider": "Mr.Pacho",
+      "CYBERSHOKE_odds": 3.21,
+      "Inner Circle_odds": 1.32
+    },
+    {
+      "provider": "Housebets",
+      "CYBERSHOKE_odds": 1.86,
+      "Inner Circle_odds": 1.86
+    },
+    {
+      "provider": "betory",
+      "CYBERSHOKE_odds": 1.86,
+      "Inner Circle_odds": 1.86
+    },
+    {
+      "provider": "Rainbet",
+      "CYBERSHOKE_odds": 1.86,
+      "Inner Circle_odds": 1.86
+    },
+    {
+      "provider": "Vavada",
+      "CYBERSHOKE_odds": 1.71,
+      "Inner Circle_odds": 1.95
+    },
+    {
+      "provider": "Lunubet",
+      "CYBERSHOKE_odds": 3.21,
+      "Inner Circle_odds": 1.32
+    },
+    {
+      "provider": "Funbet",
+      "CYBERSHOKE_odds": 3.25,
+      "Inner Circle_odds": 1.26
+    },
+    {
+      "provider": "HolyLuck",
+      "CYBERSHOKE_odds": 1.86,
+      "Inner Circle_odds": 1.86
+    },
+    {
+      "provider": "Duel.com",
+      "CYBERSHOKE_odds": 1.94,
+      "Inner Circle_odds": 1.94
+    },
+    {
+      "provider": "bigclash",
+      "CYBERSHOKE_odds": 3.25,
+      "Inner Circle_odds": 1.26
+    },
+    {
+      "provider": "duelbits",
+      "CYBERSHOKE_odds": 3.3,
+      "Inner Circle_odds": 1.28
+    },
+    {
+      "provider": "Tikataka",
+      "CYBERSHOKE_odds": 3.57,
+      "Inner Circle_odds": 1.28
+    },
+    {
+      "provider": "Glorion",
+      "CYBERSHOKE_odds": 3.25,
+      "Inner Circle_odds": 1.26
+    },
+    {
+      "provider": "Cybet",
+      "CYBERSHOKE_odds": 1.84,
+      "Inner Circle_odds": 1.88
+    },
+    {
+      "provider": "betovo",
+      "CYBERSHOKE_odds": 3.21,
+      "Inner Circle_odds": 1.32
+    }
+  ]
+}

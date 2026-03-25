@@ -1,0 +1,148 @@
+{
+  "game": "ENCE vs EYEBALLERS",
+  "team1": "ENCE",
+  "team2": "EYEBALLERS",
+  "hltv_url": "https://www.hltv.org/matches/2390123/ence-vs-eyeballers-iem-atlanta-2026-closed-qualifier",
+  "odds": [
+    {
+      "provider": "GGBet",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 5.06
+    },
+    {
+      "provider": "Thunderpick",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 4.8
+    },
+    {
+      "provider": "1xbet",
+      "ENCE_odds": 1.19,
+      "EYEBALLERS_odds": 4.31
+    },
+    {
+      "provider": "Betify",
+      "ENCE_odds": 1.86,
+      "EYEBALLERS_odds": 1.86
+    },
+    {
+      "provider": "scored",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 5.06
+    },
+    {
+      "provider": "bcgame",
+      "ENCE_odds": 1.88,
+      "EYEBALLERS_odds": 1.88
+    },
+    {
+      "provider": "22bet",
+      "ENCE_odds": 1.12,
+      "EYEBALLERS_odds": 5.0
+    },
+    {
+      "provider": "vulkan",
+      "ENCE_odds": 1.13,
+      "EYEBALLERS_odds": 5.17
+    },
+    {
+      "provider": "roobet",
+      "ENCE_odds": 1.85,
+      "EYEBALLERS_odds": 1.85
+    },
+    {
+      "provider": "GranaWin",
+      "ENCE_odds": 1.12,
+      "EYEBALLERS_odds": 5.0
+    },
+    {
+      "provider": "N1Bet",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 4.8
+    },
+    {
+      "provider": "jokery",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 5.06
+    },
+    {
+      "provider": "Mr.Pacho",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 5.06
+    },
+    {
+      "provider": "Housebets",
+      "ENCE_odds": 1.86,
+      "EYEBALLERS_odds": 1.86
+    },
+    {
+      "provider": "betory",
+      "ENCE_odds": 1.86,
+      "EYEBALLERS_odds": 1.86
+    },
+    {
+      "provider": "Rainbet",
+      "ENCE_odds": 1.86,
+      "EYEBALLERS_odds": 1.86
+    },
+    {
+      "provider": "Epicbet",
+      "ENCE_odds": 1.16,
+      "EYEBALLERS_odds": 4.72
+    },
+    {
+      "provider": "Vavada",
+      "ENCE_odds": 1.95,
+      "EYEBALLERS_odds": 1.71
+    },
+    {
+      "provider": "Lunubet",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 5.06
+    },
+    {
+      "provider": "Funbet",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 4.35
+    },
+    {
+      "provider": "HolyLuck",
+      "ENCE_odds": 1.86,
+      "EYEBALLERS_odds": 1.86
+    },
+    {
+      "provider": "Duel.com",
+      "ENCE_odds": 1.94,
+      "EYEBALLERS_odds": 1.94
+    },
+    {
+      "provider": "bigclash",
+      "ENCE_odds": 1.12,
+      "EYEBALLERS_odds": 4.8
+    },
+    {
+      "provider": "duelbits",
+      "ENCE_odds": 1.13,
+      "EYEBALLERS_odds": 5.0
+    },
+    {
+      "provider": "Tikataka",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 5.2
+    },
+    {
+      "provider": "Glorion",
+      "ENCE_odds": 1.12,
+      "EYEBALLERS_odds": 4.8
+    },
+    {
+      "provider": "Cybet",
+      "ENCE_odds": 1.86,
+      "EYEBALLERS_odds": 1.86
+    },
+    {
+      "provider": "betovo",
+      "ENCE_odds": 1.15,
+      "EYEBALLERS_odds": 5.06
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "game": "Alliance vs OG",
+  "team1": "Alliance",
+  "team2": "OG",
+  "hltv_url": "https://www.hltv.org/matches/2390122/alliance-vs-og-iem-atlanta-2026-closed-qualifier",
+  "odds": [
+    {
+      "provider": "GGBet",
+      "Alliance_odds": 1.48,
+      "OG_odds": 2.54
+    },
+    {
+      "provider": "Thunderpick",
+      "Alliance_odds": 1.38,
+      "OG_odds": 2.8
+    },
+    {
+      "provider": "1xbet",
+      "Alliance_odds": 1.42,
+      "OG_odds": 2.74
+    },
+    {
+      "provider": "Betify",
+      "Alliance_odds": 2.52,
+      "OG_odds": 1.47
+    },
+    {
+      "provider": "scored",
+      "Alliance_odds": 1.5,
+      "OG_odds": 2.49
+    },
+    {
+      "provider": "bcgame",
+      "Alliance_odds": 2.56,
+      "OG_odds": 1.49
+    },
+    {
+      "provider": "22bet",
+      "Alliance_odds": 1.39,
+      "OG_odds": 2.69
+    },
+    {
+      "provider": "vulkan",
+      "Alliance_odds": 1.49,
+      "OG_odds": 2.49
+    },
+    {
+      "provider": "roobet",
+      "Alliance_odds": 2.5,
+      "OG_odds": 1.47
+    },
+    {
+      "provider": "GranaWin",
+      "Alliance_odds": 1.39,
+      "OG_odds": 2.69
+    },
+    {
+      "provider": "N1Bet",
+      "Alliance_odds": 1.38,
+      "OG_odds": 2.8
+    },
+    {
+      "provider": "Stake",
+      "Alliance_odds": 2.4,
+      "OG_odds": 1.5
+    },
+    {
+      "provider": "jokery",
+      "Alliance_odds": 1.5,
+      "OG_odds": 2.49
+    },
+    {
+      "provider": "Mr.Pacho",
+      "Alliance_odds": 1.5,
+      "OG_odds": 2.49
+    },
+    {
+      "provider": "Housebets",
+      "Alliance_odds": 2.52,
+      "OG_odds": 1.47
+    },
+    {
+      "provider": "betory",
+      "Alliance_odds": 2.52,
+      "OG_odds": 1.47
+    },
+    {
+      "provider": "Rainbet",
+      "Alliance_odds": 2.52,
+      "OG_odds": 1.47
+    },
+    {
+      "provider": "Vavada",
+      "Alliance_odds": 2.35,
+      "OG_odds": 1.5
+    },
+    {
+      "provider": "Lunubet",
+      "Alliance_odds": 1.5,
+      "OG_odds": 2.49
+    },
+    {
+      "provider": "Funbet",
+      "Alliance_odds": 1.41,
+      "OG_odds": 2.55
+    },
+    {
+      "provider": "HolyLuck",
+      "Alliance_odds": 2.52,
+      "OG_odds": 1.47
+    },
+    {
+      "provider": "Duel.com",
+      "Alliance_odds": 2.66,
+      "OG_odds": 1.52
+    },
+    {
+      "provider": "bigclash",
+      "Alliance_odds": 1.41,
+      "OG_odds": 2.55
+    },
+    {
+      "provider": "duelbits",
+      "Alliance_odds": 1.38,
+      "OG_odds": 2.8
+    },
+    {
+      "provider": "Tikataka",
+      "Alliance_odds": 1.41,
+      "OG_odds": 2.83
+    },
+    {
+      "provider": "Glorion",
+      "Alliance_odds": 1.41,
+      "OG_odds": 2.55
+    },
+    {
+      "provider": "Cybet",
+      "Alliance_odds": 2.52,
+      "OG_odds": 1.47
+    },
+    {
+      "provider": "betovo",
+      "Alliance_odds": 1.5,
+      "OG_odds": 2.49
+    }
+  ]
+}
